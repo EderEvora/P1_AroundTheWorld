@@ -20,7 +20,7 @@ Este projeto é uma aplicação de realidade aumentada para telemóvel Android, 
 *Legenda: Atualizando...*
 
 ### Limitações conhecidas
-[Preencher conforme o teste final no telemóvel. Exemplo:] O Class Cube foi configurado no portal do Vuforia (alvo Multi, estado Active) e carrega sem erros no Unity, mas nos meus testes o reconhecimento foi menos fiável do que o do Merge Cube. Os padrões do Class Cube são mais finos, e creio que a qualidade da impressão e da câmara influenciam o resultado.
+O Class Cube foi configurado no portal do Vuforia (alvo Multi, estado Active) e carrega sem erros no Unity, mas nos meus testes o reconhecimento foi menos fiável do que o do Merge Cube. Os padrões do Class Cube são mais finos, e creio que a qualidade da impressão e da câmara influenciam o resultado.
 
 ## 2. Código e instruções de build
 - Repositório: https://github.com/EderEvora/P1_AroundTheWorld
